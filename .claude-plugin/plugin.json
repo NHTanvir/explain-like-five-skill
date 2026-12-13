@@ -1,0 +1,10 @@
+{
+  "name": "explain-like-five",
+  "version": "0.1.0",
+  "description": "Explain anything for a named audience at a measured reading level, and say what was simplified.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/explain-like-five-skill",
+  "repository": "https://github.com/NHTanvir/explain-like-five-skill",
+  "license": "MIT",
+  "keywords": ["eli5", "explain", "readability", "plain-language", "skill"]
+}

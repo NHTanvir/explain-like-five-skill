@@ -1,0 +1,64 @@
+# Terms flagged for non-technical audiences. One per line; matching ignores case.
+# Add your own terms here, or pass --jargon with your own file.
+algorithm
+API
+asynchronous
+authentication
+backend
+bandwidth
+binary
+boolean
+B-tree
+cache
+callback
+CI/CD
+client-side
+compiler
+container
+CPU
+CRUD
+daemon
+database schema
+deployment
+DNS
+encryption
+endpoint
+frontend
+hash
+hashing
+heap
+HTTP
+instantiate
+JSON
+kernel
+latency
+load balancer
+middleware
+microservice
+mutex
+namespace
+null pointer
+O(n)
+parse
+payload
+pointer
+protocol
+query
+recursion
+refactor
+regex
+repository
+runtime
+SDK
+serialization
+server-side
+SQL
+stack trace
+syntax
+thread
+throughput
+TCP
+token
+variable
+virtual machine
+webhook

@@ -1,0 +1,12 @@
+{
+  "name": "explain-like-five-skill",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "explain-like-five",
+      "source": "./",
+      "description": "Explain anything for a named audience at a measured reading level, and say what was simplified.",
+      "version": "0.1.0"
+    }
+  ]
+}
